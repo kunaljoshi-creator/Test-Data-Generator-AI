@@ -1,0 +1,14 @@
+INPUT_SCHEMA:
+{schema}
+
+TEST_REQUIREMENT:
+{requirement}
+
+TEST_MODE:
+{data_type}
+(Allowed values: VALID | INVALID | BOUNDARY | SECURITY | STRESS)
+
+NUMBER_OF_CASES:
+{count}
+
+
